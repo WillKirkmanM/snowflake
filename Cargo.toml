@@ -1,0 +1,8 @@
+[package]
+name = "snowflake"
+version = "0.1.0"
+edition = "2024"
+description = "Generate and decode Twitter Snowflake IDs"
+
+[dependencies]
+clap = { version = "=4.6.6", default-features = false, features = ["derive", "std", "help", "usage", "error-context", "suggestions"] }
